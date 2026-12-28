@@ -18,6 +18,18 @@ A synthetic test changes the background while keeping each object and its pixel 
 
 A C# simulator generates demonstrations for a NumPy policy. In one run, searching the final layer increased wins from **365 to 422** on the same 600 held-out matches against scripted opponents. The [runner](https://github.com/Sunknight0328/arena-lab/blob/main/run.py) checks seed pairs, starting sides and outcomes.
 
+## Reproduce the vision experiment
+
+With Python 3.10+ and NumPy installed, run the following commands on a CPU. The script generates its own images and reports accuracy and prediction changes over five seeds.
+
+```sh
+git clone https://github.com/Sunknight0328/vision-shortcuts.git
+cd vision-shortcuts
+python experiment.py
+```
+
+[Inspect the generator and model](https://github.com/Sunknight0328/vision-shortcuts/blob/main/experiment.py) · [Compare the saved runs](https://github.com/Sunknight0328/vision-shortcuts/blob/main/results.json)
+
 ## Engineering projects
 
 | Project | What to explore |
